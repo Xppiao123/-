@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-pixel: 'Silkscreen', 'IBM Plex Mono', monospace;
+    --font-mono: 'IBM Plex Mono', monospace;
+    --font-sans: 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #0c1017;
+    color: #e6edf5;
+    margin: 0;
+  }
+}
+
+.font-pixel {
+  font-family: var(--font-pixel);
+}
+
+.font-mono-tech {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.pixel-canvas {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+/* Crisp tactile pixel-stepped range slider */
+input[type='range'].pixel-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: #1b2432;
+  height: 6px;
+  border: 1px solid #303d50;
+  outline: none;
+}
+
+input[type='range'].pixel-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 12px;
+  height: 16px;
+  background: #f59e0b;
+  border: 2px solid #fef3c7;
+  cursor: pointer;
+}
+
+input[type='range'].pixel-slider::-moz-range-thumb {
+  width: 12px;
+  height: 16px;
+  background: #f59e0b;
+  border: 2px solid #fef3c7;
+  border-radius: 0;
+  cursor: pointer;
+}

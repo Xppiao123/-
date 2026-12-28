@@ -1,0 +1,6 @@
+{
+  "name": "脉冲硅片 · GPU 电信号模拟",
+  "description": "像素风 GPU 电信号实体图模拟器：可视化 AI 实体信号团、用户输入信号注入、GPU 矩阵运算振荡与 Token 解码输出。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
